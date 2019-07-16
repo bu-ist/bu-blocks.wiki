@@ -1,7 +1,7 @@
 Welcome to the bu-blocks wiki!
 
 # Global
-## In-Progress  Base Block
+In-Progress  Base Block
 ## In-Progress  BUniverse
 ## Ready  Caption Paragraph
 ## In-Progress  Pullquote
