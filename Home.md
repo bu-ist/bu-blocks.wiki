@@ -9,15 +9,15 @@ Welcome to the bu-blocks wiki!
 1. Slideshow
 
 # Editorial
-## Aside
-## Click to Tweet
-## In-Progress  
-## Ready  Drawer
-## Ready  Headline
-## In-Progress  Intro Paragraph
-## In-Progress  Lead-In
-## Ready  Listicle
-## Ready  Modal
-## In-Progress  Photo-Essay
-## Ready  Related Stories
+1. Aside
+1. Click to Tweet
+1. In-Progress  
+1. Drawer
+1. Headline
+1. Intro Paragraph
+1. Lead-In
+1. Listicle
+1. Modal
+1. Photo-Essay
+1. Related Stories
 
