@@ -11,7 +11,6 @@ Welcome to the bu-blocks wiki!
 # Editorial
 1. Aside
 1. Click to Tweet
-1. In-Progress  
 1. Drawer
 1. Headline
 1. Intro Paragraph
