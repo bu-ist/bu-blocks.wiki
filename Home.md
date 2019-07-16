@@ -1,12 +1,11 @@
 Welcome to the bu-blocks wiki!
 
 # Global
-In-Progress  Base Block
-## In-Progress  BUniverse
-## Ready  Caption Paragraph
-## In-Progress  Pullquote
-## In-Progress  Sample
-## In-Progress  Slideshow
+1. Base BlockBUniverse
+1. Caption Paragraph
+1. Pullquote
+1. Sample
+1. Slideshow
 
 # Editorial
 ## Aside
