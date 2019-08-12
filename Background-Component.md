@@ -32,7 +32,7 @@ The media types to allow to be added as background media.
 
 ### blockProps
 
-Properties of the block using the component.
+The `props` object of the block using the component.
 
 - Type: `Object`
 - Required: Yes
