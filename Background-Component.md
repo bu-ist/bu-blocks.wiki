@@ -24,7 +24,7 @@ The component accepts the following props.
 
 ### allowedMediaTypes
 
-The media types to allow to be added as background media
+The media types to allow to be added as background media.
 
 - Type: `Array`
 - Required: No
