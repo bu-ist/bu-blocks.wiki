@@ -7,6 +7,12 @@ The Background component renders an interface for adding background media via up
 ```jsx
 import Background, { BackgroundAttributes } from '../../components/background';
 
+registerBlockType( 'prefix/blockname', {
+	title: __( 'Block Name' ),
+	attributes: {
+		...BackgroundAttributes,
+	},
+
 <Background
 	blockProps={ props }
 />
