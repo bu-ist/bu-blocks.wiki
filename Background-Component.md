@@ -18,6 +18,15 @@ registerBlockType( 'prefix/blockname', {
 />
 ```
 
+### onChange
+
+Additional handling when media is selected.
+
+- Type: `Function`
+- Required: No
+
+The argument passed to the callback is the object returned by the selected media item.
+
 ## Props
 
 The component accepts the following props.
