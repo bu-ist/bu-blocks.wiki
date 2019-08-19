@@ -18,15 +18,6 @@ registerBlockType( 'prefix/blockname', {
 />
 ```
 
-### onChange
-
-Additional handling when media is selected.
-
-- Type: `Function`
-- Required: No
-
-The argument passed to the callback is the object returned by the selected media item.
-
 ## Props
 
 The component accepts the following props.
@@ -69,6 +60,15 @@ Opt-in property to display the media upload/add control in the main content area
 - Type: `Boolean`
 - Required: No
 - Default: `false`
+
+### onChange
+
+Additional handling when media is selected.
+
+- Type: `Function`
+- Required: No
+
+The argument passed to the callback is the object returned by the selected media item.
 
 ### options
 
