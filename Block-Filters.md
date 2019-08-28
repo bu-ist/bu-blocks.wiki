@@ -64,6 +64,8 @@ Blocks with server-side rendering also have PHP filters to match their JavaScrip
 * `bu_blocks_blockname_after_opening`
 * `bu_blocks_blockname_before_closing`
 
+In these cases, too, the `classnames` filter passes the string of default classes (in most cases), and the other two are currently set up with just an empty string.
+
 ## List of Block Filters
 
 ### Aside
@@ -137,10 +139,19 @@ The headline block consists of a single `RichText` component, and therefore has 
 * `bu_blocks_leadin_classnames`
 * `bu_blocks_leadin_after_opening`
 * `bu_blocks_leadin_before_closing`
-* `bu_blocks_leadin_primary_term` Action hook used by BU-Prepress for outputting the primary term markup
-* `bu_blocks_leadin_meta_bar` Action hook used by BU-Prepress for outputting the metabar block
-* `bu_blocks_publication_slug` General hook 
-* `bu_blocks_background` - General action hook used by the Background component
+* `bu_blocks_leadin_primary_term`
+  * Action hook used by BU-Prepress for displaying the primary term markup. Accepts:
+    * int `$post_id` The ID of the post containing the block.
+* `bu_blocks_leadin_meta_bar`
+  * Action hook used by BU-Prepress for displaying the metabar block. Accepts:
+    * bool `$display` Whether to display the metabar.
+* `bu_blocks_publication_slug`
+  * General hook used by BU-Prepress for filtering the publication slug: Accepts:
+    * string `$publication_slug` The publication slug. 'bu-blocks' by default.
+* `bu_blocks_background`
+  * General action hook used by the Background component. Accepts:
+    * array `$attributes` The block attributes.
+    * mixed `$image_size` Image size to display.
 
 ### Listicle
 
@@ -175,6 +186,39 @@ The headline block consists of a single `RichText` component, and therefore has 
 * `buBlocks.pullquote.beforeClosingOutput`
 
 ### Related Stories
+
+* `buBlocks.relatedstories.classNames`
+* `buBlocks.relatedStories.afterOpening`
+* `buBlocks.relatedStories.beforeClosing`
+* `buBlocks.relatedStories.yarppPostTypes`
+  * Used by Prepress to filter the post type YARPP should retrieve. Accepts:
+    * `postTypes` {array} The array of post types. Default `[ 'post' ]`.
+* `buBlocks.relatedStories.postTypes`
+  * Used by Prepress to filter the post type retrieved by manual searches. Accepts:
+    * `postTypes` {array} The array of post types. Default `[ 'post' ]`.
+* `buBlocks.relatedStories.displayListItem`
+  * Used by Prepress to append the `Shared From` markup. Accepts:
+    * `content`     {string} Original content to filter (unused).
+    * `post`        {object} The post being displayed in the block.
+    * `currentPost` {string} The post containing the block.
+* `bu_blocks_related_stories_class_names`
+* `bu_blocks_related_stories_after_opening`
+* `bu_blocks_related_stories_before_closing`
+* `bu_prepress_related_stories_block_attributes`
+  * Filters the attributes used when rendering the related stories block. Unused. Accepts:
+    * array `$attributes` Attributes provided for block rendering.
+* `bu_blocks_related_stories_post_types`
+  * Used by BU-Prepress to filter the post types used when displaying related stories. Accepts:
+    * array `$post_types` A list of post types to pass.
+    * bool  `$manual`     Whether the request is manual (true) or YARPP (false).
+* `bu_blocks_related_stories_article_category`
+  * Filters the display of the post category. Accepts:
+    * bool   `$display` Whether to display the post category. Default false.
+    * object `$post`    The post being displayed in the block.
+* `bu_blocks_related_stories_close_article`
+  * Used by BU-Prepress to display the `Shared From` markup. Accepts:
+    * object `$post`       The post being displayed in the block.
+    * int    `$article_id` The ID of the post containing the block.
 
 ### Slideshow
 
