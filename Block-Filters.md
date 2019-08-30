@@ -118,11 +118,11 @@ The headline block consists of a single `RichText` component, and therefore has 
 
 ### Intro Paragraph
 
-* `buBlocks.introparagraph.classNames`
-* `buBlocks.introparagraph.afterOpening`
-* `buBlocks.introparagraph.beforeClosing`
-* `buBlocks.introparagraph.afterOpeningOutput`
-* `buBlocks.introparagraph.beforeClosingOutput`
+* `buBlocks.introParagraph.classNames`
+* `buBlocks.introParagraph.afterOpening`
+* `buBlocks.introParagraph.beforeClosing`
+* `buBlocks.introParagraph.afterOpeningOutput`
+* `buBlocks.introParagraph.beforeClosingOutput`
 
 ### Leadin
 
@@ -173,11 +173,11 @@ The headline block consists of a single `RichText` component, and therefore has 
 
 ### Photo Essay
 
-* `buBlocks.photoessay.classNames`
-* `buBlocks.photoessay.afterOpening`
-* `buBlocks.photoessay.beforeClosing`
-* `buBlocks.photoessay.afterOpeningOutput`
-* `buBlocks.photoessay.beforeClosingOutput`
+* `buBlocks.photoEssay.classNames`
+* `buBlocks.photoEssay.afterOpening`
+* `buBlocks.photoEssay.beforeClosing`
+* `buBlocks.photoEssay.afterOpeningOutput`
+* `buBlocks.photoEssay.beforeClosingOutput`
 
 ### Pull Quote
 
@@ -189,7 +189,7 @@ The headline block consists of a single `RichText` component, and therefore has 
 
 ### Related Stories
 
-* `buBlocks.relatedstories.classNames`
+* `buBlocks.relatedStories.classNames`
 * `buBlocks.relatedStories.afterOpening`
 * `buBlocks.relatedStories.beforeClosing`
 * `buBlocks.relatedStories.yarppPostTypes`
