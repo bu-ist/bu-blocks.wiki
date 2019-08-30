@@ -1,6 +1,6 @@
 # Block Filters
 
-Each block provided by this plugin has (at least) three filters that can be used to modify the block.
+Each block provided by this BU-Blocks has (at least) three filters that can be used to modify the block.
 
 ## JavaScript Filters
 
@@ -67,6 +67,10 @@ Blocks with server-side rendering also have PHP filters to match their JavaScrip
 * `bu_blocks_blockname_before_closing`
 
 In these cases, too, the `classnames` filter passes the string of default classes (in most cases), and the other two are currently set up with just an empty string.
+
+## Additional Filtering
+
+For more extensive changes, like removing, adding, or even potentially reordering fields, additional filters would need to be added to the block. For example, refer to the use of the `buPrepress.editionBlocks.decorativeTitleField` and `buPrepress.editionBlocks.decorativeTitleOutput` filters in the [Edition: Contact Us block](https://github.com/bu-ist/bu-prepress/blob/develop/src/blocks/edition/contact-us/contact-us.js) from BU-Prepress and how they are leveraged by the [r-editorial](https://github.com/bu-ist/r-editorial/blob/develop/bu-prepress/edition-blocks/decorative-title.js) theme. Also refer to the [Edition: Featured Classnote block](https://github.com/bu-ist/bu-prepress/blob/develop/src/blocks/edition/featured-classnote/index.php)'s PHP file (and the accompanying hook in [r-editorial](https://github.com/bu-ist/r-editorial/blob/develop/bu-prepress/edition-blocks/decorative-title.php)) for an example of how to leverage these filters in blocks with server-side rendering.
 
 ## List of Block Filters
 
