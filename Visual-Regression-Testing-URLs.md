@@ -44,14 +44,17 @@ https://www.bu.edu/articles/2019/bob-fishman/
 ```
 https://www.bu.edu/articles/2020/decked-out-dorms-aleja-mclinn-sha22/
 https://www.bu.edu/articles/2020/pov-the-100th-anniversary-of-prohibition-reminds-us-that-bans-rarely-work/
-https://www.bu.edu/articles/2020/wheelock-college-human-development/
 https://www.bu.edu/articles/2019/seasons-greetings/
 https://www.bu.edu/articles/2019/transforming-research-at-boston-university/
 
 ```
 ### editorial/drawer
 ```
-
+https://www.bu.edu/articles/2020/latest-bu-news-on-coronavirus/
+https://www.bu.edu/articles/2019/shore-leave-boston-tiki-bar/
+https://www.bu.edu/articles/2019/bu-launches-new-program-to-help-students-facing-hunger/
+https://www.bu.edu/articles/2020/kara-nielsen-food-trend-spotter/
+https://www.bu.edu/articles/2020/filling-a-local-news-void/
 
 ```
 ### editorial/headline
@@ -65,6 +68,36 @@ https://www.bu.edu/articles/2019/transforming-research-at-boston-university/
 
 ```
 ### bu/leadin
+```
+
+
+```
+### editorial/listicle
+```
+
+
+```
+### editorial/modal
+```
+
+
+```
+### editorial/photoessay
+```
+
+
+```
+### bu/pullquote
+```
+
+
+```
+### editorial/relatedstories
+```
+
+
+```
+### bu/stats
 ```
 
 
