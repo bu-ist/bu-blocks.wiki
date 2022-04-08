@@ -1,8 +1,8 @@
-You can use the following lists of URLs for visual regression testing.
+You can use the following lists of URLs for visual regression testing. You should run one test at a time, using the VPN so that if you are banned, you can disconnect and reconnect. 
 
-## Editorial
+## Editorial (as of Feb 2020)
 
-## College of Communication
+## College of Communication (as of 4/8/22)
 ```
 http://www.bu.edu/com/articles/the-intern-factor/
 http://www.bu.edu/com/articles/back-to-the-big-screen/
@@ -106,7 +106,7 @@ http://www.bu.edu/com/articles/tackling-communications-lack-of-diversity/
 http://www.bu.edu/com/articles/in-search-of-great-narrative/
 ```
 
-## School of Law
+## School of Law (as of 4/8/22)
 ```
 https://www.bu.edu/law/record/articles/2022/keeping-the-cameras-rolling/
 https://www.bu.edu/law/record/articles/2022/a-mock-music-service-teaches-real-legal-skills/
@@ -196,7 +196,7 @@ https://www.bu.edu/law/record/articles/2020/five-recent-books-from-bu-law-facult
 https://www.bu.edu/law/record/articles/2020/laura-peabody-mass-general-brigham-response-to-the-covid-19-pandemic/
 ```
 
-## School of Public Health
+## School of Public Health (as of 4/8/22)
 ```
 https://www.bu.edu/sph/news/articles/2022/integrating-behavioral-health-at-fqhcs-improves-access-treatment-for-children-of-color/
 https://www.bu.edu/sph/news/articles/2022/less-seen-less-heard-upending-the-effects-of-systemic-racism-on-new-hampshires-educational-system/
