@@ -38,15 +38,13 @@ https://www.bu.edu/articles/2019/all-the-buzz-why-students-swarm-to-bu-beekeepin
 ```
 https://www.bu.edu/articles/2020/geena-davis/
 https://www.bu.edu/articles/2019/bob-fishman/
-
 ```
 ### editorial/custom-html
 ```
-https://www.bu.edu/articles/2020/decked-out-dorms-aleja-mclinn-sha22/
+https://www.bu.edu/articles/2020/decked-out-dorms-jordan-kreindler/
 https://www.bu.edu/articles/2020/pov-the-100th-anniversary-of-prohibition-reminds-us-that-bans-rarely-work/
 https://www.bu.edu/articles/2019/seasons-greetings/
 https://www.bu.edu/articles/2019/transforming-research-at-boston-university/
-
 ```
 ### editorial/drawer
 ```
@@ -55,7 +53,6 @@ https://www.bu.edu/articles/2019/shore-leave-boston-tiki-bar/
 https://www.bu.edu/articles/2019/bu-launches-new-program-to-help-students-facing-hunger/
 https://www.bu.edu/articles/2020/kara-nielsen-food-trend-spotter/
 https://www.bu.edu/articles/2020/filling-a-local-news-void/
-
 ```
 ### editorial/headline
 ```
@@ -64,7 +61,6 @@ https://www.bu.edu/articles/2020/data-science-jobs/
 https://www.bu.edu/articles/2020/india-poppy-farms/
 https://www.bu.edu/articles/2020/climate-policy-presidential-candidates-ranked/
 https://www.bu.edu/articles/2020/tributes-winter-spring-2020/
-
 ```
 ### editorial/introparagraph
 ```
@@ -73,7 +69,6 @@ https://www.bu.edu/articles/2019/reacting-to-ben-shapiro-speech-at-bu/
 https://www.bu.edu/articles/2019/one-year-later-bu-alum-reflects-on-covering-the-tree-of-life-massacre-and-winning-a-pulitzer-prize/
 https://www.bu.edu/articles/2020/india-poppy-farms/
 https://www.bu.edu/articles/2020/working-to-change-the-way-corporations-hire/
-
 ```
 ### bu/leadin
 ```
@@ -82,36 +77,49 @@ https://www.bu.edu/articles/2020/visualizing-the-heliosphere-merav-opher/
 https://www.bu.edu/articles/2020/com-katzenberg-spielberg-short-form/
 https://www.bu.edu/articles/2020/working-for-equity-in-boston-public-schools/
 https://www.bu.edu/articles/2020/wheelock-college-human-development/
-
 ```
 ### editorial/listicle
 ```
-
-
+https://www.bu.edu/articles/2020/grab-a-slice-national-pizza-day-is-sunday/
+https://www.bu.edu/articles/2019/12-scientific-breakthroughs-2019/
+https://www.bu.edu/articles/2019/boston-university-2019-social-media-highlights/
+https://www.bu.edu/articles/2019/thrift-stores-boston/
+https://www.bu.edu/articles/2019/get-your-licks-in-national-ice-cream-cone-day-is-sunday/
 ```
 ### editorial/modal
 ```
-
-
+https://www.bu.edu/articles/2020/mike-eruzione-making-of-a-miracle/
+https://www.bu.edu/articles/2019/making-primary-care-a-priority/
+https://www.bu.edu/articles/2017/avrum-spira-janssen-pharmaceutical-companies/
+https://www.bu.edu/articles/2020/geena-davis/
 ```
 ### editorial/photoessay
 ```
-
-
+https://www.bu.edu/articles/2020/india-poppy-farms/
+https://www.bu.edu/articles/2020/sedrick-huckaby-paintings/
+https://www.bu.edu/articles/2020/love-and-courtship-terrier-style/
+https://www.bu.edu/articles/2020/new-howard-thurman-center-tour/
+https://www.bu.edu/articles/2020/cgs-lecturers-new-picture-book-introduces-young-readers-to-literary-classics/
 ```
 ### bu/pullquote
 ```
-
-
+https://www.bu.edu/articles/2020/annie-leonard-bu-idea-conference/
+https://www.bu.edu/articles/2020/listen-up-new-law-requires-massachusetts-drivers-to-use-phone-hands-free/
+https://www.bu.edu/articles/2020/campus-public-artwork-kimber-chewning/
+https://www.bu.edu/articles/2020/working-for-equity-in-boston-public-schools/
+https://www.bu.edu/articles/2020/susan-mickey-brings-a-designers-eye-to-the-school-of-theatre/
 ```
 ### editorial/relatedstories
 ```
-
+https://www.bu.edu/articles/2019/pov-why-a-formal-impeachment-inquiry-makes-sense/
+https://www.bu.edu/articles/2019/pov-impeachment-inquiry-nothing-more-than-a-sham/
+https://www.bu.edu/articles/2020/wheelock-college-human-development/
 
 ```
 ### bu/stats
 ```
-
+https://www.bu.edu/articles/2019/campaign-for-bu-fundraising-statistics/
+https://www.bu.edu/articles/2020/geena-davis/
 
 ```
 
