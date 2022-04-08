@@ -14,7 +14,7 @@ You can use the following lists of URLs for visual regression testing. You shoul
 
 ## Editorial (as of Feb 2020)
 
-**editorial/aside**
+### editorial/aside
 ```
 https://www.bu.edu/articles/2019/campaign-for-boston-university-timeline/
 https://www.bu.edu/articles/2019/campaign-for-boston-university-faq/
@@ -22,17 +22,52 @@ https://www.bu.edu/articles/2020/geena-davis/
 https://www.bu.edu/articles/2020/new-howard-thurman-center-tour/
 https://www.bu.edu/articles/2019/racial-disparities-in-maternal-health/
 ```
-**editorial-preset/aside**
+### editorial-preset/aside
 ```
 None found.
 ```
-**bu/buniverse**
+### bu/buniverse
 ```
 https://www.bu.edu/articles/2019/making-mri-scans-faster/
 https://www.bu.edu/articles/2019/massachusetts-ban-on-vaping-products/
 https://www.bu.edu/articles/2019/how-to-carve-a-turkey/
 https://www.bu.edu/articles/2020/mike-eruzione-making-of-a-miracle/
 https://www.bu.edu/articles/2019/all-the-buzz-why-students-swarm-to-bu-beekeeping/
+```
+### bu/button
+```
+https://www.bu.edu/articles/2020/geena-davis/
+https://www.bu.edu/articles/2019/bob-fishman/
+
+```
+### editorial/custom-html
+```
+https://www.bu.edu/articles/2020/decked-out-dorms-aleja-mclinn-sha22/
+https://www.bu.edu/articles/2020/pov-the-100th-anniversary-of-prohibition-reminds-us-that-bans-rarely-work/
+https://www.bu.edu/articles/2020/wheelock-college-human-development/
+https://www.bu.edu/articles/2019/seasons-greetings/
+https://www.bu.edu/articles/2019/transforming-research-at-boston-university/
+
+```
+### editorial/drawer
+```
+
+
+```
+### editorial/headline
+```
+
+
+```
+### editorial/introparagraph
+```
+
+
+```
+### bu/leadin
+```
+
+
 ```
 
 ## College of Communication (as of 4/8/22)
