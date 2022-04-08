@@ -1,5 +1,17 @@
 You can use the following lists of URLs for visual regression testing. You should run one test at a time, using the VPN so that if you are banned, you can disconnect and reconnect. 
 
+**To create a new list of URLs using wp-cli:**
+1. Clone the site you want to create URLs for into your sandbox.
+1. SSH to the server.
+1. cd to your sandbox's themes folder.
+1. Run this wp-cli command, replacing `YOURSANDBOXSITEURL` with the site you want to create URLs for in your sandbox. `wp post list --post_type=bu-article --url=YOURSANDBOXSITEURL --fields=url --format=csv`
+
+**To create a manually curated list of URLs by block used:**
+1. Clone the site to your sandbox.
+1. Log into WordPress.
+1. In the Articles post type, search for the block name you want to test. You can use https://github.com/bu-ist/bu-blocks/blob/develop/src/block-support.js#L36-L53 to find the names of the blocks supported in this repo.
+1. Add the URLs to each article you want to test here.
+
 ## Editorial (as of Feb 2020)
 
 ## College of Communication (as of 4/8/22)
