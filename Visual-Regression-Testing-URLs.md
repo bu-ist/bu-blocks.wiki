@@ -14,6 +14,27 @@ You can use the following lists of URLs for visual regression testing. You shoul
 
 ## Editorial (as of Feb 2020)
 
+**editorial/aside**
+```
+https://www.bu.edu/articles/2019/campaign-for-boston-university-timeline/
+https://www.bu.edu/articles/2019/campaign-for-boston-university-faq/
+https://www.bu.edu/articles/2020/geena-davis/
+https://www.bu.edu/articles/2020/new-howard-thurman-center-tour/
+https://www.bu.edu/articles/2019/racial-disparities-in-maternal-health/
+```
+**editorial-preset/aside**
+```
+None found.
+```
+**bu/buniverse**
+```
+https://www.bu.edu/articles/2019/making-mri-scans-faster/
+https://www.bu.edu/articles/2019/massachusetts-ban-on-vaping-products/
+https://www.bu.edu/articles/2019/how-to-carve-a-turkey/
+https://www.bu.edu/articles/2020/mike-eruzione-making-of-a-miracle/
+https://www.bu.edu/articles/2019/all-the-buzz-why-students-swarm-to-bu-beekeeping/
+```
+
 ## College of Communication (as of 4/8/22)
 ```
 http://www.bu.edu/com/articles/the-intern-factor/
