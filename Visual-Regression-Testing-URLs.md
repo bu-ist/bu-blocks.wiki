@@ -59,12 +59,20 @@ https://www.bu.edu/articles/2020/filling-a-local-news-void/
 ```
 ### editorial/headline
 ```
-
+https://www.bu.edu/articles/2020/meet-bus-plant-parents/
+https://www.bu.edu/articles/2020/data-science-jobs/
+https://www.bu.edu/articles/2020/india-poppy-farms/
+https://www.bu.edu/articles/2020/climate-policy-presidential-candidates-ranked/
+https://www.bu.edu/articles/2020/tributes-winter-spring-2020/
 
 ```
 ### editorial/introparagraph
 ```
-
+https://www.bu.edu/articles/2019/assaf-swissa-founder-and-creative-director-superdigital/
+https://www.bu.edu/articles/2019/reacting-to-ben-shapiro-speech-at-bu/
+https://www.bu.edu/articles/2019/one-year-later-bu-alum-reflects-on-covering-the-tree-of-life-massacre-and-winning-a-pulitzer-prize/
+https://www.bu.edu/articles/2020/india-poppy-farms/
+https://www.bu.edu/articles/2020/working-to-change-the-way-corporations-hire/
 
 ```
 ### bu/leadin
